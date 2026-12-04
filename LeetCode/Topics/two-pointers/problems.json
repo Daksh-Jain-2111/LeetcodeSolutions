@@ -2,8 +2,30 @@
   "version": 1,
   "topic": {
     "slug": "two-pointers",
-    "name": "Two Pointers"
+    "name": "Two Pointers",
+    "tagId": "9"
   },
-  "updatedAt": "2026-12-04T07:34:17.494Z",
-  "problems": []
+  "updatedAt": "2026-12-04T07:37:31.323Z",
+  "problems": [
+    {
+      "frontendId": "3884",
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "problemName": "3884-first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+      "folderPath": "LeetCode/3884-first-matching-character-from-both-ends/",
+      "readmePath": "LeetCode/3884-first-matching-character-from-both-ends/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3884-first-matching-character-from-both-ends.java",
+          "path": "LeetCode/3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.java",
+          "sha": "fa5e419295e648c2b039c59c9f4b2a21f0ac3424",
+          "lastSyncedAt": "2026-12-04T07:37:31.323Z"
+        }
+      ]
+    }
+  ]
 }

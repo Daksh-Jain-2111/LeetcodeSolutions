@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-04T07:37:31.323Z",
+  "updatedAt": "2026-12-04T15:36:26.706Z",
   "problems": [
+    {
+      "frontendId": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "slug": "longest-substring-without-repeating-characters",
+      "problemName": "0003-longest-substring-without-repeating-characters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+      "folderPath": "LeetCode/0003-longest-substring-without-repeating-characters/",
+      "readmePath": "LeetCode/0003-longest-substring-without-repeating-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0003-longest-substring-without-repeating-characters.java",
+          "path": "LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java",
+          "sha": "c873388b27220ae703ffd7220e53a7a3c13e19e6",
+          "lastSyncedAt": "2026-12-04T15:36:26.706Z"
+        }
+      ]
+    },
     {
       "frontendId": "3884",
       "title": "First Matching Character From Both Ends",

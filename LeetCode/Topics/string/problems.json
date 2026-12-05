@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-04T16:13:52.926Z",
+  "updatedAt": "2026-12-05T05:44:50.417Z",
   "problems": [
     {
       "frontendId": "3",
@@ -44,6 +44,26 @@
           "path": "LeetCode/0020-valid-parentheses/0020-valid-parentheses.java",
           "sha": "de6b5b0ac895321409d85597c3d09daf37af70a7",
           "lastSyncedAt": "2026-12-04T16:13:52.926Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3561",
+      "title": "Resulting String After Adjacent Removals",
+      "slug": "resulting-string-after-adjacent-removals",
+      "problemName": "3561-resulting-string-after-adjacent-removals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/",
+      "folderPath": "LeetCode/3561-resulting-string-after-adjacent-removals/",
+      "readmePath": "LeetCode/3561-resulting-string-after-adjacent-removals/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3561-resulting-string-after-adjacent-removals.java",
+          "path": "LeetCode/3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.java",
+          "sha": "70cb5d24f6bcceb9c5193aa8d2c38d967744d7bb",
+          "lastSyncedAt": "2026-12-05T05:44:50.417Z"
         }
       ]
     },

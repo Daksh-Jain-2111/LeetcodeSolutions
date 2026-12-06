@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-03T16:40:44.484Z",
+  "updatedAt": "2026-12-06T06:28:44.275Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0001-two-sum/0001-two-sum.py",
           "sha": "cdeecb951e99cf4c6aba6609e51e1cef11c73c94",
           "lastSyncedAt": "2026-12-03T16:40:44.484Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2097",
+      "title": "Valid Arrangement of Pairs",
+      "slug": "valid-arrangement-of-pairs",
+      "problemName": "2097-valid-arrangement-of-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+      "folderPath": "LeetCode/2097-valid-arrangement-of-pairs/",
+      "readmePath": "LeetCode/2097-valid-arrangement-of-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2097-valid-arrangement-of-pairs.java",
+          "path": "LeetCode/2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.java",
+          "sha": "21156642bec689a96e346fbe3d58ee1472e204d9",
+          "lastSyncedAt": "2026-12-06T06:28:44.275Z"
         }
       ]
     }

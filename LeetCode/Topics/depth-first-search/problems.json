@@ -5,8 +5,28 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-06T06:28:44.275Z",
+  "updatedAt": "2026-12-07T12:04:32.720Z",
   "problems": [
+    {
+      "frontendId": "1203",
+      "title": "Sort Items by Groups Respecting Dependencies",
+      "slug": "sort-items-by-groups-respecting-dependencies",
+      "problemName": "1203-sort-items-by-groups-respecting-dependencies",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
+      "folderPath": "LeetCode/1203-sort-items-by-groups-respecting-dependencies/",
+      "readmePath": "LeetCode/1203-sort-items-by-groups-respecting-dependencies/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1203-sort-items-by-groups-respecting-dependencies.java",
+          "path": "LeetCode/1203-sort-items-by-groups-respecting-dependencies/1203-sort-items-by-groups-respecting-dependencies.java",
+          "sha": "fa120a5b64c03b14d5a2a12acb6404fe7b1a6311",
+          "lastSyncedAt": "2026-12-07T12:04:32.720Z"
+        }
+      ]
+    },
     {
       "frontendId": "2097",
       "title": "Valid Arrangement of Pairs",

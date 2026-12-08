@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T06:28:44.275Z",
+  "updatedAt": "2026-12-08T15:31:09.250Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "LeetCode/2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.java",
           "sha": "21156642bec689a96e346fbe3d58ee1472e204d9",
           "lastSyncedAt": "2026-12-06T06:28:44.275Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2256",
+      "title": "Minimum Average Difference",
+      "slug": "minimum-average-difference",
+      "problemName": "2256-minimum-average-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+      "folderPath": "LeetCode/2256-minimum-average-difference/",
+      "readmePath": "LeetCode/2256-minimum-average-difference/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2256-minimum-average-difference.java",
+          "path": "LeetCode/2256-minimum-average-difference/2256-minimum-average-difference.java",
+          "sha": "1532fd26ffd4ebdd4ebbf137c9318ab214e76ec0",
+          "lastSyncedAt": "2026-12-08T15:31:09.250Z"
         }
       ]
     }

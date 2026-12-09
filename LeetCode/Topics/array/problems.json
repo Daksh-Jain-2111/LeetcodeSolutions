@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-08T15:31:09.250Z",
+  "updatedAt": "2026-12-09T13:24:38.261Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "LeetCode/2256-minimum-average-difference/2256-minimum-average-difference.java",
           "sha": "1532fd26ffd4ebdd4ebbf137c9318ab214e76ec0",
           "lastSyncedAt": "2026-12-08T15:31:09.250Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2301",
+      "title": "Match Substring After Replacement",
+      "slug": "match-substring-after-replacement",
+      "problemName": "2301-match-substring-after-replacement",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/match-substring-after-replacement/",
+      "folderPath": "LeetCode/2301-match-substring-after-replacement/",
+      "readmePath": "LeetCode/2301-match-substring-after-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2301-match-substring-after-replacement.java",
+          "path": "LeetCode/2301-match-substring-after-replacement/2301-match-substring-after-replacement.java",
+          "sha": "ad9125a2ea7f9efc6a0e88ccddaef2f6f8bb811e",
+          "lastSyncedAt": "2026-12-09T13:24:38.261Z"
         }
       ]
     }

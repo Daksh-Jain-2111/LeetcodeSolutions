@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-04T15:36:26.706Z",
+  "updatedAt": "2026-12-10T14:43:40.819Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java",
           "sha": "c873388b27220ae703ffd7220e53a7a3c13e19e6",
           "lastSyncedAt": "2026-12-04T15:36:26.706Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2295",
+      "title": "Replace Elements in an Array",
+      "slug": "replace-elements-in-an-array",
+      "problemName": "2295-replace-elements-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-elements-in-an-array/",
+      "folderPath": "LeetCode/2295-replace-elements-in-an-array/",
+      "readmePath": "LeetCode/2295-replace-elements-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2295-replace-elements-in-an-array.java",
+          "path": "LeetCode/2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.java",
+          "sha": "d548fe8dfc66368b932fb6f58e0e6779cdcfc301",
+          "lastSyncedAt": "2026-12-10T14:43:40.819Z"
         }
       ]
     }

@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 10 | 3 | 5 | 2 |
+| 11 | 3 | 6 | 2 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 5 days | 7 |
+| 2 days | 5 days | 8 |
 
 | Date | Problems |
 | --- | ---: |
@@ -22,21 +22,22 @@ Contains topicwise list of solved problems.
 | 2026-12-06 | 1 |
 | 2026-12-07 | 2 |
 | 2026-12-10 | 1 |
+| 2026-12-11 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| String | 5 | 50% |
-| Array | 3 | 30% |
-| Hash Table | 3 | 30% |
-| Depth-First Search | 2 | 20% |
-| Graph Theory | 2 | 20% |
-| Simulation | 2 | 20% |
-| Stack | 2 | 20% |
-| Bracket Sequences | 1 | 10% |
-| Breadth-First Search | 1 | 10% |
-| Directed Acyclic Graph | 1 | 10% |
+| String | 6 | 55% |
+| Array | 3 | 27% |
+| Hash Table | 3 | 27% |
+| Depth-First Search | 2 | 18% |
+| Graph Theory | 2 | 18% |
+| Simulation | 2 | 18% |
+| Stack | 2 | 18% |
+| Two Pointers | 2 | 18% |
+| Bracket Sequences | 1 | 9% |
+| Breadth-First Search | 1 | 9% |
 
 ## Topics
 
@@ -61,7 +62,7 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Stack](Topics/stack/) | 2 |
-| [String](Topics/string/) | 5 |
+| [String](Topics/string/) | 6 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 1 |
+| [Two Pointers](Topics/two-pointers/) | 2 |
 <!---LeetHub Summary End-->

@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-10T14:43:40.819Z",
+  "updatedAt": "2026-12-12T11:47:06.093Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java",
           "sha": "c873388b27220ae703ffd7220e53a7a3c13e19e6",
           "lastSyncedAt": "2026-12-04T15:36:26.706Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1202",
+      "title": "Smallest String With Swaps",
+      "slug": "smallest-string-with-swaps",
+      "problemName": "1202-smallest-string-with-swaps",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-string-with-swaps/",
+      "folderPath": "LeetCode/1202-smallest-string-with-swaps/",
+      "readmePath": "LeetCode/1202-smallest-string-with-swaps/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1202-smallest-string-with-swaps.java",
+          "path": "LeetCode/1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
+          "sha": "0c323c36631c2cd7a1a550b2b2d2eec332622996",
+          "lastSyncedAt": "2026-12-12T11:47:06.093Z"
         }
       ]
     },

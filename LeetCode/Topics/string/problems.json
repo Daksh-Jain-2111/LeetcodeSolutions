@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T11:47:06.093Z",
+  "updatedAt": "2026-12-13T08:17:39.425Z",
   "problems": [
     {
       "frontendId": "3",
@@ -64,6 +64,26 @@
           "path": "LeetCode/1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
           "sha": "0c323c36631c2cd7a1a550b2b2d2eec332622996",
           "lastSyncedAt": "2026-12-12T11:47:06.093Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1844",
+      "title": "Replace All Digits with Characters",
+      "slug": "replace-all-digits-with-characters",
+      "problemName": "1844-replace-all-digits-with-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-all-digits-with-characters/",
+      "folderPath": "LeetCode/1844-replace-all-digits-with-characters/",
+      "readmePath": "LeetCode/1844-replace-all-digits-with-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1844-replace-all-digits-with-characters.java",
+          "path": "LeetCode/1844-replace-all-digits-with-characters/1844-replace-all-digits-with-characters.java",
+          "sha": "8af43dfd557aca0984f1b9972956822b56c7f15c",
+          "lastSyncedAt": "2026-12-13T08:17:39.425Z"
         }
       ]
     },

@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-07T12:02:35.963Z",
+  "updatedAt": "2026-12-14T15:58:41.646Z",
   "problems": [
     {
       "frontendId": "2086",
@@ -24,6 +24,26 @@
           "path": "LeetCode/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.java",
           "sha": "454ada382252a3b5ab0ee98f9ebf2bc413c3bdef",
           "lastSyncedAt": "2026-12-07T12:02:35.963Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2088",
+      "title": "Count Fertile Pyramids in a Land",
+      "slug": "count-fertile-pyramids-in-a-land",
+      "problemName": "2088-count-fertile-pyramids-in-a-land",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
+      "folderPath": "LeetCode/2088-count-fertile-pyramids-in-a-land/",
+      "readmePath": "LeetCode/2088-count-fertile-pyramids-in-a-land/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2088-count-fertile-pyramids-in-a-land.java",
+          "path": "LeetCode/2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.java",
+          "sha": "8f82431e188eb987ce1cc4814d8f305bbef9a558",
+          "lastSyncedAt": "2026-12-14T15:58:41.646Z"
         }
       ]
     }

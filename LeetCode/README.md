@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 12 | 3 | 7 | 2 |
+| 14 | 3 | 8 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 5 days | 9 |
+| 1 days | 5 days | 10 |
 
 | Date | Problems |
 | --- | ---: |
@@ -23,48 +23,51 @@ Contains topicwise list of solved problems.
 | 2026-12-07 | 2 |
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
-| 2026-12-12 | 1 |
+| 2026-12-12 | 2 |
+| 2026-12-14 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| String | 6 | 50% |
-| Array | 4 | 33% |
-| Hash Table | 3 | 25% |
-| Depth-First Search | 2 | 17% |
-| Graph Theory | 2 | 17% |
-| Greedy | 2 | 17% |
-| Math | 2 | 17% |
-| Simulation | 2 | 17% |
-| Stack | 2 | 17% |
-| Two Pointers | 2 | 17% |
+| String | 7 | 50% |
+| Array | 6 | 43% |
+| Hash Table | 4 | 29% |
+| Depth-First Search | 3 | 21% |
+| Breadth-First Search | 2 | 14% |
+| Dynamic Programming | 2 | 14% |
+| Graph Theory | 2 | 14% |
+| Greedy | 2 | 14% |
+| Math | 2 | 14% |
+| Simulation | 2 | 14% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 6 |
+| [Array](Topics/array/) | 8 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 2 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 2 |
+| [Depth-First Search](Topics/depth-first-search/) | 3 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 1 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
 | [Eulerian Path](Topics/eulerian-path/) | 1 |
 | [Graph Theory](Topics/graph/) | 2 |
 | [Greedy](Topics/greedy/) | 2 |
-| [Hash Table](Topics/hash-table/) | 3 |
+| [Hash Table](Topics/hash-table/) | 4 |
 | [Linked List](Topics/linked-list/) | 1 |
 | [Math](Topics/math/) | 2 |
+| [Matrix](Topics/matrix/) | 1 |
 | [prefix-sum](Topics/prefix-sum/) | 0 |
 | [Recursion](Topics/recursion/) | 1 |
 | [Semi-Eulerian Graph](Topics/semi-eulerian-graph/) | 1 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 1 |
+| [Sorting](Topics/sorting/) | 2 |
 | [Stack](Topics/stack/) | 2 |
-| [String](Topics/string/) | 6 |
+| [String](Topics/string/) | 8 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 2 |
+| [Union-Find](Topics/union-find/) | 1 |
 <!---LeetHub Summary End-->

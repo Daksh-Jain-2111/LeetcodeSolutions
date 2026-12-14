@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T11:47:06.093Z",
+  "updatedAt": "2026-12-14T15:58:41.646Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "LeetCode/1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
           "sha": "0c323c36631c2cd7a1a550b2b2d2eec332622996",
           "lastSyncedAt": "2026-12-12T11:47:06.093Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2088",
+      "title": "Count Fertile Pyramids in a Land",
+      "slug": "count-fertile-pyramids-in-a-land",
+      "problemName": "2088-count-fertile-pyramids-in-a-land",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
+      "folderPath": "LeetCode/2088-count-fertile-pyramids-in-a-land/",
+      "readmePath": "LeetCode/2088-count-fertile-pyramids-in-a-land/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2088-count-fertile-pyramids-in-a-land.java",
+          "path": "LeetCode/2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.java",
+          "sha": "8f82431e188eb987ce1cc4814d8f305bbef9a558",
+          "lastSyncedAt": "2026-12-14T15:58:41.646Z"
         }
       ]
     },

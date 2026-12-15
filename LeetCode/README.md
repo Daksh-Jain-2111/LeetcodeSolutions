@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 14 | 3 | 8 | 3 |
+| 15 | 3 | 9 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 5 days | 10 |
+| 2 days | 5 days | 11 |
 
 | Date | Problems |
 | --- | ---: |
@@ -25,30 +25,31 @@ Contains topicwise list of solved problems.
 | 2026-12-11 | 1 |
 | 2026-12-12 | 2 |
 | 2026-12-14 | 1 |
+| 2026-12-15 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| String | 7 | 50% |
-| Array | 6 | 43% |
-| Hash Table | 4 | 29% |
-| Depth-First Search | 3 | 21% |
-| Breadth-First Search | 2 | 14% |
-| Dynamic Programming | 2 | 14% |
-| Graph Theory | 2 | 14% |
-| Greedy | 2 | 14% |
-| Math | 2 | 14% |
-| Simulation | 2 | 14% |
+| Array | 7 | 47% |
+| String | 7 | 47% |
+| Depth-First Search | 4 | 27% |
+| Hash Table | 4 | 27% |
+| Breadth-First Search | 3 | 20% |
+| Dynamic Programming | 2 | 13% |
+| Graph Theory | 2 | 13% |
+| Greedy | 2 | 13% |
+| Math | 2 | 13% |
+| Matrix | 2 | 13% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 8 |
+| [Array](Topics/array/) | 9 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 2 |
-| [Depth-First Search](Topics/depth-first-search/) | 3 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 3 |
+| [Depth-First Search](Topics/depth-first-search/) | 4 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
@@ -58,7 +59,7 @@ Contains topicwise list of solved problems.
 | [Hash Table](Topics/hash-table/) | 4 |
 | [Linked List](Topics/linked-list/) | 1 |
 | [Math](Topics/math/) | 2 |
-| [Matrix](Topics/matrix/) | 1 |
+| [Matrix](Topics/matrix/) | 2 |
 | [prefix-sum](Topics/prefix-sum/) | 0 |
 | [Recursion](Topics/recursion/) | 1 |
 | [Semi-Eulerian Graph](Topics/semi-eulerian-graph/) | 1 |

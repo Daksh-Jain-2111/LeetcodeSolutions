@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 15 | 3 | 9 | 3 |
+| 16 | 3 | 10 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 5 days | 11 |
+| 3 days | 5 days | 12 |
 
 | Date | Problems |
 | --- | ---: |
@@ -26,17 +26,18 @@ Contains topicwise list of solved problems.
 | 2026-12-12 | 2 |
 | 2026-12-14 | 1 |
 | 2026-12-15 | 1 |
+| 2026-12-16 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 7 | 47% |
-| String | 7 | 47% |
-| Depth-First Search | 4 | 27% |
-| Hash Table | 4 | 27% |
-| Breadth-First Search | 3 | 20% |
-| Dynamic Programming | 2 | 13% |
+| Array | 8 | 50% |
+| String | 7 | 44% |
+| Depth-First Search | 4 | 25% |
+| Hash Table | 4 | 25% |
+| Breadth-First Search | 3 | 19% |
+| Dynamic Programming | 3 | 19% |
 | Graph Theory | 2 | 13% |
 | Greedy | 2 | 13% |
 | Math | 2 | 13% |
@@ -46,12 +47,12 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 9 |
+| [Array](Topics/array/) | 10 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 3 |
 | [Depth-First Search](Topics/depth-first-search/) | 4 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 2 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
 | [Eulerian Path](Topics/eulerian-path/) | 1 |
 | [Graph Theory](Topics/graph/) | 2 |

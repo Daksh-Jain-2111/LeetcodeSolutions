@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T15:58:41.646Z",
+  "updatedAt": "2026-12-16T14:46:13.877Z",
   "problems": [
     {
       "frontendId": "2086",
@@ -44,6 +44,26 @@
           "path": "LeetCode/2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.java",
           "sha": "8f82431e188eb987ce1cc4814d8f305bbef9a558",
           "lastSyncedAt": "2026-12-14T15:58:41.646Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3738",
+      "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+      "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "problemName": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+      "folderPath": "LeetCode/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+      "readmePath": "LeetCode/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.java",
+          "path": "LeetCode/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.java",
+          "sha": "d52790c947afa1fd4f920f47f4a134d6130375c7",
+          "lastSyncedAt": "2026-12-16T14:46:13.877Z"
         }
       ]
     }

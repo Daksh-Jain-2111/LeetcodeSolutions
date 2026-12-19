@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 16 | 3 | 10 | 3 |
+| 17 | 4 | 10 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 5 days | 12 |
+| 1 days | 5 days | 13 |
 
 | Date | Problems |
 | --- | ---: |
@@ -27,29 +27,32 @@ Contains topicwise list of solved problems.
 | 2026-12-14 | 1 |
 | 2026-12-15 | 1 |
 | 2026-12-16 | 1 |
+| 2026-12-19 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 8 | 50% |
-| String | 7 | 44% |
-| Depth-First Search | 4 | 25% |
-| Hash Table | 4 | 25% |
-| Breadth-First Search | 3 | 19% |
-| Dynamic Programming | 3 | 19% |
-| Graph Theory | 2 | 13% |
-| Greedy | 2 | 13% |
-| Math | 2 | 13% |
-| Matrix | 2 | 13% |
+| Array | 9 | 53% |
+| String | 8 | 47% |
+| Depth-First Search | 4 | 24% |
+| Hash Table | 4 | 24% |
+| Breadth-First Search | 3 | 18% |
+| Dynamic Programming | 3 | 18% |
+| Two Pointers | 3 | 18% |
+| Graph Theory | 2 | 12% |
+| Greedy | 2 | 12% |
+| Math | 2 | 12% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 10 |
+| [Array](Topics/array/) | 11 |
+| [Binary Search](Topics/binary-search/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 3 |
+| [Combinatorics](Topics/combinatorics/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 4 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
@@ -59,8 +62,9 @@ Contains topicwise list of solved problems.
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Table](Topics/hash-table/) | 4 |
 | [Linked List](Topics/linked-list/) | 1 |
-| [Math](Topics/math/) | 2 |
+| [Math](Topics/math/) | 3 |
 | [Matrix](Topics/matrix/) | 2 |
+| [number-theory](Topics/number-theory/) | 0 |
 | [prefix-sum](Topics/prefix-sum/) | 0 |
 | [Recursion](Topics/recursion/) | 1 |
 | [Semi-Eulerian Graph](Topics/semi-eulerian-graph/) | 1 |
@@ -68,8 +72,8 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 2 |
 | [Stack](Topics/stack/) | 2 |
-| [String](Topics/string/) | 8 |
+| [String](Topics/string/) | 9 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 2 |
+| [Two Pointers](Topics/two-pointers/) | 3 |
 | [Union-Find](Topics/union-find/) | 1 |
 <!---LeetHub Summary End-->

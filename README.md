@@ -6,6 +6,7 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 ## Array
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Enumeration
@@ -56,4 +57,12 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/1201-ugly-number-iii) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## String
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->

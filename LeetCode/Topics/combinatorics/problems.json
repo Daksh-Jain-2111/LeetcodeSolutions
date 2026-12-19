@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "combinatorics",
+    "name": "Combinatorics",
+    "tagId": "61056"
+  },
+  "updatedAt": "2026-12-19T13:00:54.621Z",
+  "problems": [
+    {
+      "frontendId": "1201",
+      "title": "Ugly Number III",
+      "slug": "ugly-number-iii",
+      "problemName": "1201-ugly-number-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/ugly-number-iii/",
+      "folderPath": "LeetCode/1201-ugly-number-iii/",
+      "readmePath": "LeetCode/1201-ugly-number-iii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1201-ugly-number-iii.java",
+          "path": "LeetCode/1201-ugly-number-iii/1201-ugly-number-iii.java",
+          "sha": "bb9c6f74dfc52ae860a86c9dfafee2ee76ed94a7",
+          "lastSyncedAt": "2026-12-19T13:00:54.621Z"
+        }
+      ]
+    }
+  ]
+}

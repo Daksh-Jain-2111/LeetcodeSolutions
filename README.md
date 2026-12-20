@@ -7,6 +7,7 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Enumeration
@@ -65,4 +66,12 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->

@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-12T11:43:36.016Z",
+  "updatedAt": "2026-12-22T12:11:19.206Z",
   "problems": [
     {
       "frontendId": "2086",
@@ -24,6 +24,26 @@
           "path": "LeetCode/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.java",
           "sha": "454ada382252a3b5ab0ee98f9ebf2bc413c3bdef",
           "lastSyncedAt": "2026-12-07T12:02:35.963Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3545",
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+      "problemName": "3545-minimum-deletions-for-at-most-k-distinct-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+      "folderPath": "LeetCode/3545-minimum-deletions-for-at-most-k-distinct-characters/",
+      "readmePath": "LeetCode/3545-minimum-deletions-for-at-most-k-distinct-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3545-minimum-deletions-for-at-most-k-distinct-characters.java",
+          "path": "LeetCode/3545-minimum-deletions-for-at-most-k-distinct-characters/3545-minimum-deletions-for-at-most-k-distinct-characters.java",
+          "sha": "5841771914e14a4f59700659ddc2cce5d77d11a5",
+          "lastSyncedAt": "2026-12-22T12:11:19.206Z"
         }
       ]
     },

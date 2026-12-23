@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-22T12:11:19.206Z",
+  "updatedAt": "2026-12-23T10:40:49.177Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "LeetCode/1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
           "sha": "0c323c36631c2cd7a1a550b2b2d2eec332622996",
           "lastSyncedAt": "2026-12-12T11:47:06.093Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2262",
+      "title": "Total Appeal of A String",
+      "slug": "total-appeal-of-a-string",
+      "problemName": "2262-total-appeal-of-a-string",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/total-appeal-of-a-string/",
+      "folderPath": "LeetCode/2262-total-appeal-of-a-string/",
+      "readmePath": "LeetCode/2262-total-appeal-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2262-total-appeal-of-a-string.java",
+          "path": "LeetCode/2262-total-appeal-of-a-string/2262-total-appeal-of-a-string.java",
+          "sha": "e7249254ef0cba515d10a3be077a96cc6a36e19c",
+          "lastSyncedAt": "2026-12-23T10:40:49.177Z"
         }
       ]
     },

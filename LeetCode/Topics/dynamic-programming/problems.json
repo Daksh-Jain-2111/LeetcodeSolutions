@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-16T14:46:13.877Z",
+  "updatedAt": "2026-12-23T10:40:49.177Z",
   "problems": [
     {
       "frontendId": "2086",
@@ -44,6 +44,26 @@
           "path": "LeetCode/2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.java",
           "sha": "8f82431e188eb987ce1cc4814d8f305bbef9a558",
           "lastSyncedAt": "2026-12-14T15:58:41.646Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2262",
+      "title": "Total Appeal of A String",
+      "slug": "total-appeal-of-a-string",
+      "problemName": "2262-total-appeal-of-a-string",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/total-appeal-of-a-string/",
+      "folderPath": "LeetCode/2262-total-appeal-of-a-string/",
+      "readmePath": "LeetCode/2262-total-appeal-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2262-total-appeal-of-a-string.java",
+          "path": "LeetCode/2262-total-appeal-of-a-string/2262-total-appeal-of-a-string.java",
+          "sha": "e7249254ef0cba515d10a3be077a96cc6a36e19c",
+          "lastSyncedAt": "2026-12-23T10:40:49.177Z"
         }
       ]
     },

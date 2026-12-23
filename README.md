@@ -17,6 +17,7 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 ## Dynamic Programming
 |  |
 | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Prefix Sum
 |  |
@@ -66,6 +67,7 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2262-total-appeal-of-a-string](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
@@ -78,6 +80,7 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 ## Hash Table
 |  |
 | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |

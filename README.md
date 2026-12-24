@@ -30,6 +30,7 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/1201-ugly-number-iii) |
 ## Binary Search
 |  |
@@ -94,4 +95,8 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

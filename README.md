@@ -31,6 +31,7 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/1201-ugly-number-iii) |
 ## Binary Search
 |  |
@@ -99,4 +100,16 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->

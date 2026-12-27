@@ -34,6 +34,7 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 | [0319-bulb-switcher](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/1201-ugly-number-iii) |
+| [3894-traffic-signal-color](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -72,6 +73,7 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -119,4 +121,5 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->

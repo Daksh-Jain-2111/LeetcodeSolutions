@@ -11,6 +11,7 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3842-toggle-light-bulbs](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Enumeration
 |  |
 | ------- |
@@ -24,6 +25,7 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Li Chao Tree
 |  |
 | ------- |

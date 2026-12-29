@@ -9,6 +9,7 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -21,6 +22,7 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -111,6 +113,7 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -124,4 +127,16 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3894-traffic-signal-color) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->

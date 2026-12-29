@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-25T13:01:27.783Z",
+  "updatedAt": "2026-12-29T12:10:40.559Z",
   "problems": [
     {
       "frontendId": "672",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0672-bulb-switcher-ii/0672-bulb-switcher-ii.java",
           "sha": "7ccf620b6c1354b2058c8191b7e7540ee4f0e940",
           "lastSyncedAt": "2026-12-25T13:01:27.783Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3530",
+      "title": "Maximum Profit from Valid Topological Order in DAG",
+      "slug": "maximum-profit-from-valid-topological-order-in-dag",
+      "problemName": "3530-maximum-profit-from-valid-topological-order-in-dag",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/",
+      "folderPath": "LeetCode/3530-maximum-profit-from-valid-topological-order-in-dag/",
+      "readmePath": "LeetCode/3530-maximum-profit-from-valid-topological-order-in-dag/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3530-maximum-profit-from-valid-topological-order-in-dag.java",
+          "path": "LeetCode/3530-maximum-profit-from-valid-topological-order-in-dag/3530-maximum-profit-from-valid-topological-order-in-dag.java",
+          "sha": "f763e7b74c7773ab44072453aa29d52fb148df24",
+          "lastSyncedAt": "2026-12-29T12:10:40.559Z"
         }
       ]
     }

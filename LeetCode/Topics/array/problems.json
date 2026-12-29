@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T13:06:21.503Z",
+  "updatedAt": "2026-12-29T12:10:40.559Z",
   "problems": [
     {
       "frontendId": "1",
@@ -184,6 +184,26 @@
           "path": "LeetCode/2301-match-substring-after-replacement/2301-match-substring-after-replacement.java",
           "sha": "ad9125a2ea7f9efc6a0e88ccddaef2f6f8bb811e",
           "lastSyncedAt": "2026-12-09T13:24:38.261Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3530",
+      "title": "Maximum Profit from Valid Topological Order in DAG",
+      "slug": "maximum-profit-from-valid-topological-order-in-dag",
+      "problemName": "3530-maximum-profit-from-valid-topological-order-in-dag",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/",
+      "folderPath": "LeetCode/3530-maximum-profit-from-valid-topological-order-in-dag/",
+      "readmePath": "LeetCode/3530-maximum-profit-from-valid-topological-order-in-dag/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3530-maximum-profit-from-valid-topological-order-in-dag.java",
+          "path": "LeetCode/3530-maximum-profit-from-valid-topological-order-in-dag/3530-maximum-profit-from-valid-topological-order-in-dag.java",
+          "sha": "f763e7b74c7773ab44072453aa29d52fb148df24",
+          "lastSyncedAt": "2026-12-29T12:10:40.559Z"
         }
       ]
     },

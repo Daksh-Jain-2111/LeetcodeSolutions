@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-27T09:39:49.278Z",
+  "updatedAt": "2026-12-30T14:26:40.810Z",
   "problems": [
     {
       "frontendId": "3",
@@ -104,6 +104,26 @@
           "path": "LeetCode/1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.java",
           "sha": "df4ada6c62f99f6219f96231efaec4e0dd6585e0",
           "lastSyncedAt": "2026-12-19T13:06:21.503Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2053",
+      "title": "Kth Distinct String in an Array",
+      "slug": "kth-distinct-string-in-an-array",
+      "problemName": "2053-kth-distinct-string-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+      "folderPath": "LeetCode/2053-kth-distinct-string-in-an-array/",
+      "readmePath": "LeetCode/2053-kth-distinct-string-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2053-kth-distinct-string-in-an-array.java",
+          "path": "LeetCode/2053-kth-distinct-string-in-an-array/2053-kth-distinct-string-in-an-array.java",
+          "sha": "fc82fbc9ff553a1e28a47ca24992d9bc08242638",
+          "lastSyncedAt": "2026-12-30T14:26:40.810Z"
         }
       ]
     },

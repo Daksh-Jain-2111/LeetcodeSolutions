@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 22 | 5 | 12 | 5 |
+| 23 | 6 | 12 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 5 days | 18 |
+| 2 days | 5 days | 19 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-06 | 1 |
 | 2026-12-07 | 2 |
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
@@ -29,27 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-12-25 | 1 |
 | 2026-12-27 | 1 |
 | 2026-12-29 | 1 |
+| 2026-12-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 10 | 45% |
-| String | 10 | 45% |
-| Depth-First Search | 5 | 23% |
-| Dynamic Programming | 5 | 23% |
-| Hash Table | 5 | 23% |
-| Math | 5 | 23% |
-| Breadth-First Search | 4 | 18% |
-| Graph Theory | 3 | 14% |
-| Simulation | 3 | 14% |
-| Two Pointers | 3 | 14% |
+| Array | 11 | 48% |
+| String | 11 | 48% |
+| Hash Table | 6 | 26% |
+| Depth-First Search | 5 | 22% |
+| Dynamic Programming | 5 | 22% |
+| Math | 5 | 22% |
+| Breadth-First Search | 4 | 17% |
+| Graph Theory | 3 | 13% |
+| Simulation | 3 | 13% |
+| Two Pointers | 3 | 13% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 12 |
+| [Array](Topics/array/) | 13 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Bitmask](Topics/bitmask/) | 1 |
@@ -57,7 +57,7 @@ Contains topicwise list of solved problems.
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 4 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
-| [counting](Topics/counting/) | 0 |
+| [Counting](Topics/counting/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 5 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 5 |
@@ -65,7 +65,7 @@ Contains topicwise list of solved problems.
 | [Eulerian Path](Topics/eulerian-path/) | 1 |
 | [Graph Theory](Topics/graph/) | 3 |
 | [Greedy](Topics/greedy/) | 3 |
-| [Hash Table](Topics/hash-table/) | 6 |
+| [Hash Table](Topics/hash-table/) | 7 |
 | [Linked List](Topics/linked-list/) | 1 |
 | [Math](Topics/math/) | 6 |
 | [Matrix](Topics/matrix/) | 2 |
@@ -77,7 +77,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 3 |
 | [Stack](Topics/stack/) | 2 |
-| [String](Topics/string/) | 12 |
+| [String](Topics/string/) | 13 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 3 |
 | [Union-Find](Topics/union-find/) | 1 |

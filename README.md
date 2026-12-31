@@ -134,6 +134,7 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/1791-find-center-of-star-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |

@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-29T12:10:40.559Z",
+  "updatedAt": "2026-12-31T13:40:31.528Z",
   "problems": [
     {
       "frontendId": "1203",
@@ -24,6 +24,26 @@
           "path": "LeetCode/1203-sort-items-by-groups-respecting-dependencies/1203-sort-items-by-groups-respecting-dependencies.java",
           "sha": "fa120a5b64c03b14d5a2a12acb6404fe7b1a6311",
           "lastSyncedAt": "2026-12-07T12:04:32.720Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1791",
+      "title": "Find Center of Star Graph",
+      "slug": "find-center-of-star-graph",
+      "problemName": "1791-find-center-of-star-graph",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-center-of-star-graph/",
+      "folderPath": "LeetCode/1791-find-center-of-star-graph/",
+      "readmePath": "LeetCode/1791-find-center-of-star-graph/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1791-find-center-of-star-graph.java",
+          "path": "LeetCode/1791-find-center-of-star-graph/1791-find-center-of-star-graph.java",
+          "sha": "ad73428e4878e652f20c9ae8df87e53857dad64c",
+          "lastSyncedAt": "2026-12-31T13:40:31.528Z"
         }
       ]
     },

@@ -43,6 +43,7 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
 |  |
@@ -144,4 +145,8 @@ My LeetCode solutions, documenting my journey of mastering Data Structures &amp;
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Daksh-Jain-2111/LeetcodeSolutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
